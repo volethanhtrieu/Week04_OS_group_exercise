@@ -1,0 +1,17 @@
+# Compiled binary (rebuild with `make`)
+matmul
+*.o
+
+# Experiment output from run_experiments.sh, collect_results.py and plot.py
+results/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
